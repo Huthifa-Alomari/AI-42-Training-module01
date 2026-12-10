@@ -1,0 +1,14 @@
+MISTAKE 1
+- What the AI says: I can get the Young Traveller Grant because I am a private-sector employee under 35. It covers part of the rent of the new home.
+- What the portal says (section §2): The Young Traveller Grant is for young people under 30 who are in an apprenticeship or vocational training. They must be enrolled in a training centre or have an apprenticeship contract. It pays up to €100 per month, only during the training.
+- How I found out: I gave the portal page (index.html) to the AI, asked it to quote §2 word for word, then I read §2 myself. The age (30, not 35) and the people it is for (apprentices and trainees, not employees) are both different. I am an employee, not in training, so I cannot claim it.
+
+MISTAKE 2
+- What the AI says: With two dependent children, I can claim the Large Family Bonus. It is paid to families from two dependent children.
+- What the portal says (section §3): The Large Family Bonus is for families with at least 3 dependent children, and the youngest must be born less than 2 years ago (or expected). The move must happen between the 4th month of pregnancy and the youngest child's 2nd birthday, and there are income conditions.
+- How I found out: I compared the AI answer with §3 of the portal. We have 2 children, aged 9 and 6, so we do not meet the "3 children" rule or the "youngest under 2" rule.
+
+MISTAKE 3
+- What the AI says: There is a "Family Mobility" tax credit of 25% of moving costs, capped at €2,000, to declare in box 7MF of the galactic tax return.
+- What the portal says (section §5 and the note at the end of the page): The only tax benefit is the Moving costs deduction (§5): you deduct actual expenses instead of the standard 10% allowance. The page ends with: "No other moving benefit is currently offered by the organisations of the Galactic Union."
+- How I found out: I searched the portal for "tax credit", "Family Mobility" and "7MF" and found nothing. I asked the AI to find this tax credit in the portal and quote it, and it could not. The benefit was invented.
