@@ -1,14 +1,16 @@
+Actions
 | Action | Owner | Deadline |
 |--------|-------|----------|
-| Reply to Sofia: give the deadline for the packaging files and say if Helena must approve them before printing | Me | Today |
-| Call Helena Brandt to reassure her, and give a firm answer on quantities: 2,000 impossible for the launch; 1,500 on the launch date, and option of 300 more (1,800 total) in a separate delivery one week after the launch | Me | In the next few days (before the globe count is due, in 4 days) |
-| Send Marek a short AUBE status update (where we are, risks, what I suggest) | Me | Before the management committee, in 2 days at 9am |
-| Confirm the exact number of globes (1,500 or 1,800) to Aiko, after Helena's answer | Me + Thomas | In 4 days (or Aiko loses the carrier's slot) |
+| Reply to Sofia: give the deadline for the packaging files and say if Helena must approve them before printing | Nova | Today |
+| Call Helena Brandt to reassure her, and give a firm answer on quantities: 2,000 impossible for the launch; 1,500 on the launch date, and option of 300 more (1,800 total) in a separate delivery one week after the launch | Nova | In the next few days (before the globe count is due, in 4 days) |
+| Send Marek a short AUBE status update (where we are, risks, what I suggest) | Nova | Before the management committee, in 2 days at 9am |
+| Confirm the exact number of globes (1,500 or 1,800) to Aiko, after Helena's answer | Nova + Thomas | In 4 days (or Aiko loses the carrier's slot) |
 | If Helena accepts the extra 300: confirm the order of 300 extra globes with Santraginus Glass (delivered one week after the first delivery) | Thomas | In 4 days (same time as the count for Aiko) |
 | Book the transport for the globe delivery | Aiko | As soon as the globe count is confirmed (in 4 days at the latest) |
 | Send the matt brass renders of the 3 lamps to Helena | Sofia | In 3 days |
 | Produce the 3 matt brass prototypes | Thomas | In 9 days |
-| Update the AUBE packaging with the new Bazar Betelgeuse logo (brand guidelines from Helena) | Sofia | New logo starts in 10 days; exact packaging deadline to be fixed by me |
+| Update the AUBE packaging with the new Bazar Betelgeuse logo (brand guidelines from Helena) | Sofia | New logo starts in 10 days; exact packaging deadline to be fixed by Nova |
 | Deliver the 1,500 globes to the Light City site | Kofi Mensah (Santraginus Glass) | In 21 days |
 | Assemble the lamps (2 weeks after the globes arrive) | Thomas | In 35 days |
 | Transport the lamps to the Bazar Betelgeuse warehouses (3 days) | Aiko | In 38 days, before the launch in 42 days (no margin) |
+
